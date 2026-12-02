@@ -1,92 +1,34 @@
+# user regsistration api you need dispay the username and welcome msg after registraation by reusing the function
 
-# "pending",
-#     "shipped",
-#     "delivered",
-#     "cancelled",
-#     "processing"
+# def greet(name):
+#     print(f" hii {name} welcome to new course ")
+# def registration_done(func,name):
+#     func(name)
+# registration_done(greet,"nikitha")
 
 
-# payment = input("enter (failed/successfull)")
-# delivered = input("enter (pending/delivered/cancelled/processing)")
-
-# if payment == "success":
-#     print("payment successfull")
-# elif payment == "failed":
-#     print("payment is failed") 
-# elif delivered == "pending":
-#     print("payment is still in pending")
-# elif delivered == "delivered":
-#     print("product is delivered")
-# elif delivered == "cancelled":
-#     print("product are cancelled")
-# elif delivered == "processing":
-#     print("product delivering is in process")
+# def order(order_details):
+#     return order_details
+# order_details= {"order_id":12,"order_name":"new","order_amount":120}
+# print(order(order_details))
 
 
 
-# delivered = input("enter (pending/delivered/cancelled/processing)")
+# You need a function that returns a student's name, total marks, and average marks. How can you return all three values?
 
-# match delivered:
-#     case "pending":
-#         print("payment in pending")
-#     case "delivered":
-#         print("product delivered")
-#     case "cancelled":
-#         print("product cancelled")
-#     case "processing":
-#         print("product processing")
-#     case _:
-#         print("payment is failed")
+# def student_info(student_name,total_marks,average_marks):
+#     return student_name,total_marks,average_marks
+# print(student_info("nikitha",567,234))
 
-# numbers = [45,72,80,19,8,90]
-# largest=second_largest=numbers[0]
-# for num in numbers:
-#     if num > largest:
-#         second_largest = largest
-#         largest = num
 
-#     elif num > second_largest and num != largest:
-#         second_largest = num
+#to find missing number
+num = [2,4,5,7]
+def find_missing(num):
+    missing = []
+    for i in range(1,11):
+        if i not in num:
+            missing.append(i)
+    return missing
+print(find_missing(num))
+
         
-# print("second_largest",second_largest)
-# print("largest: ",largest)
-
-
-# def add(a, b):
-#     result = a + b
-#     return result
-
-# answer = add(10, 20)
-# print(answer)
-
-# def outer():
-#     def inner():
-#         print("Hello from inner function")
-
-#     return outer()
-
-# # result = outer()
-# # result()
-# outer()
-# # print(result)
-
-
-# def outer():
-#     def inner():
-#         print("Hello from inner function")
-
-    # return 
-
-# result = outer()
-# print(result)
-# print(outer())
-
-
-
-def greet():
-    print("hello")
-def display(func):
-    func()
-display(greet)
-    
-
