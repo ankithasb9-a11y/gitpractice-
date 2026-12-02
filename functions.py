@@ -275,13 +275,204 @@
 
 # check primt or not
 
-def check_prime(num):
-    count = 0
-    for i in range(1,num+1):
-        if num%i == 0:
-            count += 1
-    if count == 2:
-        return "prime"
-    return "not prime"
-print(check_prime(20))
- 
+# def check_prime(num):
+#     count = 0
+#     for i in range(1,num+1):
+#         if num%i == 0:
+#             count += 1
+#     if count == 2:
+#         return "prime"
+#     return "not prime"
+# print(check_prime(20))
+
+# def calculate(a,b):
+#     return add(a,b),sub(a,b)
+# def add(a,b):
+#     return a+b
+# def sub(a,b):
+#     return a-b
+# print(calculate(2,3))
+
+# def check_palindrome(l):
+#     for i in l:
+#         if i == i[::-1]:
+#             print(f"{i} is a palindrome")
+#         else:
+#             print(f"{i} not a palindrome")
+# test = ["madam","track","text"]
+# check_palindrome(test)
+
+
+
+# check_number = lambda number:"even" if number%2==0 else "odd"
+# print(check_number(7))
+
+
+# def square(num):
+#     for i in num:
+#         print(i**2)
+# l = [2,3,4,5]
+# square(l)
+
+
+# l = [1,2,3,4]
+# def square(l):
+#     l1=[]
+#     for i in l:
+#         l1.append(i**2)
+#     return l1
+# print(square(l))
+
+
+# Write a function count_vowels(text) that returns the number of vowels in a string.
+# test = "education"
+# def count_vowels(test):
+#     count = 0
+#     for ch in test:
+#         if ch in "aeiou":
+#             count += 1
+#     return count
+    
+# print(count_vowels(test))
+
+
+# Create a function calculate_numbers(a, b) with two nested functions: 
+# one to calculate the sum and another to calculate the product. Return both results.
+
+
+# def calculate_numbers(a, b):
+#     def add(a,b):
+#         return a+b
+#     def sub(a,b):
+#         return a-b
+#     return add(a,b),sub(a,b)
+# print(calculate_numbers(5,4))
+
+
+# def student(**details):
+#     return details
+# print(student(name="nikitha",age=23,city="banglore"))
+
+# You need to process a list of student marks using different rules. How can passing a function as an argument help avoid writing separate processing loops?
+# A function prints a calculated value, but another function needs to use that value. What change should you make?
+# You need a function that returns a student's name, total marks, and average marks. How can you return all three values?
+# You have a function that performs a task, and you want another function to execute that task before and after displaying status messages. How would you pass the task as an argument?
+    
+
+
+# You are building a calculator. How would you design one function that can perform addition, subtraction, 
+# multiplication, or division by receiving the operation as a function argument?
+
+# def calculator(*funcs,a=2,b=5):
+#     l =[]
+#     for func in funcs:
+#         l.append(func(a,b))
+#     print(l)
+# def add(a,b):
+#     return a+b
+# def sub(a,b):
+#     return a-b
+# def mul(a,b):
+#     return a*b
+# def div(a,b):
+#     return a/b
+# calculator(add,sub,mul,div)
+
+
+# def simple_interest(p,t=3,r=10):
+#     return p*t*r/100
+# print(simple_interest(1000))
+
+
+# A function prints a calculated value, but another function needs to use that value. 
+# What change should you make?
+
+# def calculated_value(a,b):
+#     return a+b
+# def func(a,b):
+#     return calculated_value(a,b)
+# print(func(4,5))
+
+
+# You need to process a list of student marks using different rules.
+#  How can passing a function as an argument help avoid writing separate processing loops?
+# marks=[68,80,-2,56]
+# def student_marks(marks):
+#     for i in marks:
+#         if i<0:
+#             print("invalid marks")
+#         elif i>100:
+#             print("invalid marks")
+#         elif i>=35:
+#             print("pass")
+#         elif i<35 and i>0:
+#             print("fail")
+    
+# def students_details(marks):
+#     return student_marks(marks)
+# students_details(marks)
+
+
+# A1. Discount and tax. An e-commerce app gives a discount, then adds tax on the discounted amount.
+
+# def discount_amount(discount,tax,price = 1000):
+#     amount_discount = price*discount/100
+#     amount=price - amount_discount
+#     after_tax=amount*tax/100
+#     final_amount = amount+after_tax
+#     return final_amount
+# print(discount_amount(10,8))
+
+
+# Write a function withdraw(balance, amount) that rejects invalid amounts and insufficient balance,
+#  and otherwise returns the new balance. (return, validation)
+
+
+
+# def withdraw(balance, amount):
+#     if amount<=0:
+#         print("invalid amounts")
+#     elif amount>balance:
+#         print("insufficient balance")
+#     else:
+#         print(balance-amount)
+# withdraw(2000, 1900)
+
+
+# text = "apple banana apple mango banana apple"
+
+# words = text.split()
+
+# def freq(words):
+#     freq={}
+#     for word in words:
+#         if word in freq:
+#             freq[word]+=1
+#         else:
+#             freq[word]=1
+#     return freq
+
+        
+         
+# print(freq(words))
+
+
+# Password policy. Write a function that returns True only if the password has at least 8 characters, 
+# an uppercase letter,a lowercase letter, a digit and a special character. Then write a second 
+# function that returns every rule that failed. (validation)
+
+def check_password(password):
+    if len(password)<8:
+        return "password should contain atleast 8 character"
+    elif not any(ch.isupper() for ch in password):
+        return "one uppercase required"
+    elif not any(ch.islower() for ch in password):
+        return "one lowercase required"
+    elif not any(ch.isdigit() for ch in password):
+        return "one digit required"
+    elif not any(not ch.isalnum() for ch in password):
+        return "one special character required"
+    else:
+        return "strong password"
+
+print(check_password("Nikitha123"))
