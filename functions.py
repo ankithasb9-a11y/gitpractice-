@@ -461,18 +461,107 @@
 # an uppercase letter,a lowercase letter, a digit and a special character. Then write a second 
 # function that returns every rule that failed. (validation)
 
-def check_password(password):
-    if len(password)<8:
-        return "password should contain atleast 8 character"
-    elif not any(ch.isupper() for ch in password):
-        return "one uppercase required"
-    elif not any(ch.islower() for ch in password):
-        return "one lowercase required"
-    elif not any(ch.isdigit() for ch in password):
-        return "one digit required"
-    elif not any(not ch.isalnum() for ch in password):
-        return "one special character required"
-    else:
-        return "strong password"
+# def check_password(password):
+#     if len(password)<8:
+#         return "password should contain atleast 8 character"
+#     elif not any(ch.isupper() for ch in password):
+#         return "one uppercase required"
+#     elif not any(ch.islower() for ch in password):
+#         return "one lowercase required"
+#     elif not any(ch.isdigit() for ch in password):
+#         return "one digit required"
+#     elif not any(not ch.isalnum() for ch in password):
+#         return "one special character required"
+#     else:
+#         return "strong password"
 
-print(check_password("Nikitha123"))
+# print(check_password("Nikitha123"))
+
+
+# user regsistration api you need dispay the username and welcome msg after registraation by reusing the function
+
+# def greet(name):
+#     print(f" hii {name} welcome to new course ")
+# def registration_done(func,name):
+#     func(name)
+# registration_done(greet,"nikitha")
+
+
+# def order(order_details):
+#     return order_details
+# order_details= {"order_id":12,"order_name":"new","order_amount":120}
+# print(order(order_details))
+
+
+
+# You need a function that returns a student's name, total marks, and average marks. How can you return all three values?
+
+# def student_info(student_name,total_marks,average_marks):
+#     return student_name,total_marks,average_marks
+# print(student_info("nikitha",567,234))
+
+
+#to find missing number
+# num = [2,4,5,7]
+# def find_missing(num):
+#     missing = []
+#     for i in range(1,11):
+#         if i not in num:
+#             missing.append(i)
+#     return missing
+# print(find_missing(num))
+
+# A customer purchases a product. 
+# Write a function that accepts the product price and quantity and returns the total bill.
+
+# def product(price,quantity):
+#     total_bill = price*quantity
+#     return total_bill
+# print(product(200,2))
+
+# 2. Employee salary calculation
+
+# # An employee receives a basic salary. Calculate the final salary by adding HRA (20%) and DA (10%).
+# def employee_salary(salary):
+#     salary_hra=salary*20/100
+#     salary_da=salary*10/100
+#     final_salary=salary+salary_da+salary_hra
+#     return final_salary
+# print(employee_salary(2000))
+
+
+# 3. Movie ticket booking
+
+# A cinema charges ₹150 per ticket. Write a function that accepts the number of tickets and
+#  calculates the total amount.
+#  If the customer is a child, give a 20% discount.
+
+def movie_ticket(num_ofticket,amount=150,age=10):
+    if age<=10:
+        amount_discount=amount*20/100
+        discount=amount-amount_discount
+        final_amount=discount*num_ofticket
+        return final_amount
+    else:
+        final_amount=amount*num_ofticket
+        return final_amount
+
+print(movie_ticket(num_ofticket=2))
+
+
+
+
+
+
+
+# 4. Student result
+
+# Write a function that accepts a student's name and marks in three subjects. Calculate the total and average. Return all three values.
+
+# 5. Electricity bill
+
+# An electricity company charges:
+# - First 100 units: ₹2 per unit.
+# - Next 100 units: ₹3 per unit.
+# - Above 200 units: ₹5 per unit.
+# Write a function to calculate the electricity bill.
