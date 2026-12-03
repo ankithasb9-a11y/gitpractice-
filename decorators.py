@@ -1,94 +1,94 @@
 # def mydeco(func):
-#     def wrapping():
-#         print("before function")
-#         func()
-#         print("after function")
-#     return wrapping
-# @mydeco
-# def greet():
-#     print("hello all")
-# greet()
+    def wrapping():
+        print("before function")
+        func()
+        print("after function")
+    return wrapping
+@mydeco
+def greet():
+    print("hello all")
+greet()
 
 # decorators to convert output into uppercase
-# def upper_decorator(func):
-#     def wrapper():
-#         result = func()
-#         return result.upper()
-#     return wrapper
-# @upper_decorator
-# def message():
-#     return "hello python"
-# print(message()) 
+def upper_decorator(func):
+    def wrapper():
+        result = func()
+        return result.upper()
+    return wrapper
+@upper_decorator
+def message():
+    return "hello python"
+print(message()) 
 
 # decorator with arguments
-# def my_decorator(func):
-#     def wrapper(name):
-#         print("welcome")
-#         func(name)
-#     return wrapper
-# @my_decorator
-# def greet(name):
-#     print("hello",name)
-# greet("Ankitha")
+def my_decorator(func):
+    def wrapper(name):
+        print("welcome")
+        func(name)
+    return wrapper
+@my_decorator
+def greet(name):
+    print("hello",name)
+greet("Ankitha")
 
 # decorator to checks even or odd 
-# def check_number(func):
-#     def wrapper(num):
-#         if num%2==0:
-#             print("it is a even number")
-#         else:
-#             print("it is a odd number") 
-#     return wrapper
-# @check_number 
-# def display(num):
-#     print("Number:",num)
-# display(6)
-# display(7) 
+def check_number(func):
+    def wrapper(num):
+        if num%2==0:
+            print("it is a even number")
+        else:
+            print("it is a odd number") 
+    return wrapper
+@check_number 
+def display(num):
+    print("Number:",num)
+display(6)
+display(7) 
 
 # decorator to execute a function twice
-# def repeat(func):
-#     def wrapper():
-#         func()
-#         func()
-#     return wrapper
-# @repeat
-# def hello():
-#     print("hello world")
-# hello() 
+def repeat(func):
+    def wrapper():
+        func()
+        func()
+    return wrapper
+@repeat
+def hello():
+    print("hello world")
+hello() 
 
 #decorator to execute a function thrice
-# def repeat(func):
-#     def wrapper():
-#         func()
-#         func()
-#         func()
-#     return wrapper
-# @repeat
-# def hello():
-#     print("hello world")
-# hello() 
+def repeat(func):
+    def wrapper():
+        func()
+        func()
+        func()
+    return wrapper
+@repeat
+def hello():
+    print("hello world")
+hello() 
 
-# def repeat(func):
-#     def wrapper():
-#         for i in range(3):
-#             func()
-#     return wrapper
-# @repeat
-# def hello():
-#     print("hello world")
-# hello() 
+def repeat(func):
+    def wrapper():
+        for i in range(3):
+            func()
+    return wrapper
+@repeat
+def hello():
+    print("hello world")
+hello() 
 
 
 # decorator to calculate the square of a number
-# def square_decorator(func):
-#     def wrapper(num):
-#         result = func(num)
-#         return result * result
-#     return wrapper
-# @square_decorator
-# def number(num):
-#     return num
-# print(number(5))            
+def square_decorator(func):
+    def wrapper(num):
+        result = func(num)
+        return result * result
+    return wrapper
+@square_decorator
+def number(num):
+    return num
+print(number(5))            
 
 
 # decorator to check positive and negative number
