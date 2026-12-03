@@ -536,17 +536,17 @@
 #  calculates the total amount.
 #  If the customer is a child, give a 20% discount.
 
-def movie_ticket(num_ofticket,amount=150,age=10):
-    if age<=10:
-        amount_discount=amount*20/100
-        discount=amount-amount_discount
-        final_amount=discount*num_ofticket
-        return final_amount
-    else:
-        final_amount=amount*num_ofticket
-        return final_amount
+# def movie_ticket(num_ofticket,amount=150,age=10):
+#     if age<=10:
+#         amount_discount=amount*20/100
+#         discount=amount-amount_discount
+#         final_amount=discount*num_ofticket
+#         return final_amount
+#     else:
+#         final_amount=amount*num_ofticket
+#         return final_amount
 
-print(movie_ticket(num_ofticket=2))
+# print(movie_ticket(num_ofticket=2))
 
 
 
@@ -556,7 +556,34 @@ print(movie_ticket(num_ofticket=2))
 
 # 4. Student result
 
-# Write a function that accepts a student's name and marks in three subjects. Calculate the total and average. Return all three values.
+# Write a function that accepts a student's name and marks in three subjects. 
+# Calculate the total and average. Return all three values.
+# If average is 40 or above, return "Pass".
+
+
+
+# Otherwise, return "Fail".
+
+
+
+def stduent(name,marks1,marks2,marks3):
+    total=marks1+marks2+marks3
+    avg=total/3
+    if avg>40:
+        print("pass")
+    else:
+        print("fail")
+    return name,total,avg
+print(stduent("nikitha",20,10,89))
+
+
+
+
+
+
+
+
+
 
 # 5. Electricity bill
 
