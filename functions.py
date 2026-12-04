@@ -536,17 +536,17 @@
 #  calculates the total amount.
 #  If the customer is a child, give a 20% discount.
 
-def movie_ticket(num_ofticket,amount=150,age=10):
-    if age<=10:
-        amount_discount=amount*20/100
-        discount=amount-amount_discount
-        final_amount=discount*num_ofticket
-        return final_amount
-    else:
-        final_amount=amount*num_ofticket
-        return final_amount
+# def movie_ticket(num_ofticket,amount=150,age=10):
+#     if age<=10:
+#         amount_discount=amount*20/100
+#         discount=amount-amount_discount
+#         final_amount=discount*num_ofticket
+#         return final_amount
+#     else:
+#         final_amount=amount*num_ofticket
+#         return final_amount
 
-print(movie_ticket(num_ofticket=2))
+# print(movie_ticket(num_ofticket=2))
 
 
 
@@ -556,7 +556,34 @@ print(movie_ticket(num_ofticket=2))
 
 # 4. Student result
 
-# Write a function that accepts a student's name and marks in three subjects. Calculate the total and average. Return all three values.
+# Write a function that accepts a student's name and marks in three subjects. 
+# Calculate the total and average. Return all three values.
+# If average is 40 or above, return "Pass".
+
+
+
+# Otherwise, return "Fail".
+
+
+
+# def stduent(name,marks1,marks2,marks3):
+#     total=marks1+marks2+marks3
+#     avg=total/3
+#     if avg>40:
+#         print("pass")
+#     else:
+#         print("fail")
+#     return name,total,avg
+# print(stduent("nikitha",20,10,89))
+
+
+
+
+
+
+
+
+
 
 # 5. Electricity bill
 
@@ -565,3 +592,70 @@ print(movie_ticket(num_ofticket=2))
 # - Next 100 units: ₹3 per unit.
 # - Above 200 units: ₹5 per unit.
 # Write a function to calculate the electricity bill.
+
+
+# def electricity_bill(units):
+#     if units == 100:
+#         bill=units*2
+#         return bill
+#     elif units == 200:
+#         bill=(units-100)+units*3
+#         return bill
+#     elif units>200:
+#         bill=(units-200)+units*5
+#         return bill
+#     return bill
+
+# print(electricity_bill(200))
+
+# A food delivery application follows these rules:
+# - Order above ₹500 → Free delivery.
+# - Order between ₹200 and ₹500 (inclusive) → ₹30 delivery.
+# - Order below ₹200 → ₹50 delivery.
+# Write a function food_delivery(amount) that:
+# 1. Accepts the order amount.
+# 2. Checks the delivery charge.
+# 3. Adds the delivery charge to the order amount.
+# 4. Returns the final bill.
+
+# def food_delivery(order_amount):
+#     if order_amount > 500:
+#         final_bill=order_amount
+#         print(f"Free delivery and bill is {order_amount}")
+#     elif 200 <= order_amount <= 500:
+#         delivery_charge=30
+#         final_bill=order_amount+delivery_charge
+#         print(f"final bill with delivery charge {final_bill}")
+#     elif order_amount<200:
+#         delivery_charge=50
+#         final_bill=order_amount+delivery_charge
+#         print(f"final bill with delivery charge{final_bill}")
+    
+# food_delivery(100)
+
+# A company calculates employee bonuses based on experience and salary.
+
+# Rules:
+# - Experience above 5 years → 15% bonus.
+# - Experience between 3 and 5 years (inclusive) → 10% bonus.
+# - Experience below 3 years → 5% bonus.
+# - If salary is below ₹15,000, the employee receives an additional ₹1,000.
+
+def calculate_bonus(salary,experience):
+    if experience>5:
+        salary_bonus=salary*15/100
+        final_salary=salary+salary_bonus
+        return final_salary
+    elif 3<=experience<=5:
+        salary_bonus=salary*10/100
+        final_salary=salary+salary_bonus
+        return final_salary
+    elif experience<3:
+        salary_bonus=salary*5/100
+        final_salary=salary+salary_bonus
+        return final_salary
+    elif salary<15000:
+        final_salary=salary+1000
+        return final_salary
+     
+print(calculate_bonus(15000,2))
