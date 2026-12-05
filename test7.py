@@ -98,13 +98,51 @@
 # print(num_count(numbers))
 
 
-numbers = [10, 20, 10, 30, 20, 10, 40]
-def occurance(numbers):
+# numbers = [10, 20, 10, 30, 20, 10, 40]
+# def occurance(numbers):
+#     f={}
+#     for i in numbers:
+#         if i in f:
+#             f[i]+=1
+#         else:
+#             f[i]=1
+#     return f
+# print(occurance(numbers))
+
+
+# word = "banana"
+# def count_ch(word):
+#     f = {}
+#     for i in word:
+#         if i in f:
+#             f[i]+=1
+#         else:
+#             f[i]=1
+#     return f
+# print(count_ch(word))
+
+# word = "programming"
+# def count_vowel(word):
+#     f={}
+#     for i in word:
+#         if i in "aeiou":
+#             if i in f:
+#                 f[i]+=1
+#             else:
+#                 f[i]=1
+#     return f
+# print(count_vowel(word))
+
+word = "programming"
+def non_repeat(word):
     f={}
-    for i in numbers:
+    for i in word:
         if i in f:
-            f[i]+=1
+            f[i] += 1
         else:
-            f[i]=1
-    return f
-print(occurance(numbers))
+            f[i] = 1
+    for i in word:
+        if f[i]==1:
+            return i
+    return None
+print(non_repeat(word))
