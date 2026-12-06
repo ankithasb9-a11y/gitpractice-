@@ -37,3 +37,43 @@ def square(n):
     return n * n
 print(square(5))
 print(square(5))                
+
+
+# Decorator to print a function name
+def decorator(func):
+    def wrapper():
+        print("Function is starting")
+        print("Function name:", func.__name__)
+        func()
+    return wrapper
+@decorator
+def display():
+    print("Hello Python")
+display()
+
+
+# Decorator to convert text into lowercase
+def lower(func):
+    def wrapper():
+        result = func()
+        return result.lower()
+    return wrapper
+@lower
+def message():
+    return "HELLO PYTHON"
+print(message())
+
+
+# Decorator to check login
+def login_required(func):
+    def wrapper():
+        login = True
+        if login:
+            func()
+        else:
+            print("Please login first")
+    return wrapper
+@login_required
+def dashboard():
+    print("Welcome to dashboard")
+dashboard()
