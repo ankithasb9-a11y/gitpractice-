@@ -641,21 +641,53 @@
 # - Experience below 3 years → 5% bonus.
 # - If salary is below ₹15,000, the employee receives an additional ₹1,000.
 
-def calculate_bonus(salary,experience):
-    if experience>5:
-        salary_bonus=salary*15/100
-        final_salary=salary+salary_bonus
-        return final_salary
-    elif 3<=experience<=5:
-        salary_bonus=salary*10/100
-        final_salary=salary+salary_bonus
-        return final_salary
-    elif experience<3:
-        salary_bonus=salary*5/100
-        final_salary=salary+salary_bonus
-        return final_salary
-    elif salary<15000:
-        final_salary=salary+1000
-        return final_salary
+# def calculate_bonus(salary,experience):
+#     if experience>5:
+#         salary_bonus=salary*15/100
+#         final_salary=salary+salary_bonus
+#         return final_salary
+#     elif 3<=experience<=5:
+#         salary_bonus=salary*10/100
+#         final_salary=salary+salary_bonus
+#         return final_salary
+#     elif experience<3:
+#         salary_bonus=salary*5/100
+#         final_salary=salary+salary_bonus
+#         return final_salary
+#     elif salary<15000:
+#         final_salary=salary+1000
+#         return final_salary
      
-print(calculate_bonus(15000,2))
+# print(calculate_bonus(15000,2))
+
+# numbers=[2,3,4,7,8]
+# new = list(map(lambda n:str(n),numbers))
+# print(new)
+
+# sentence = "apple mango apple orange mango apple"
+# word = sentence.split()
+# f={}
+# def cout_freq(word):
+#     for i in word:
+#         if i in f:
+#             f[i]+=1
+#         else:
+#             f[i]=1
+#     return f
+# print(cout_freq(word))
+
+
+# with open("data.txt","w") as f:
+#     f.write("good noon")
+# f = open("data.txt","w")
+
+# f.close()
+# print(f.closed)
+
+with open("data.txt", "w+") as f:
+    f.write("Hello Python")
+
+    f.seek(0)
+
+    data = f.read()
+    print(data)

@@ -111,18 +111,18 @@
 # display(0) 
 
 # time decorator - calculate execution time
-# import time
-# def timer(func):
-#     def wrapper():
-#         start = time.time()
-#         func()
-#         end = time.time()
-#         print("time taken:",end - start)
-#     return wrapper
-# @timer
-# def display():
-#     print("hello world")
-# display()  
+import time
+def timer(func):
+    def wrapper():
+        start = time.time()
+        func()
+        end = time.time()
+        print("time taken:",end - start)
+    return wrapper
+@timer
+def display():
+    print("hello world")
+display()  
 
 
 # permission decorator - check access
@@ -140,3 +140,33 @@ def dashboard():
     print("welcome to dashboard") 
 dashboard()               
 
+# multiple decorators on one function
+def first(func):
+    def wrapper():
+        print("First decorator")
+        func()
+    return wrapper
+def second(func):
+    def wrapper():
+        print("Second decorator")
+        func()
+    return wrapper
+@first
+@second
+def display():
+    print("Hello Python")
+display()
+
+#Decorator with a recursive function (Factorial)
+def my_decorator(func):
+    def wrapper(n):
+        print("Calculating factorial")
+        return func(n)
+    return wrapper
+@my_decorator
+def factorial(n):
+    if n == 0 or n == 1:
+        return 1
+    else:
+        return n * factorial(n - 1)
+print(factorial(5))
