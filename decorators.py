@@ -170,3 +170,32 @@ def factorial(n):
     else:
         return n * factorial(n - 1)
 print(factorial(5))
+
+# decorator to add two numbers in python
+def my_decorators(func):
+    def wrapper(a,b):
+        print("adding two numbers")
+        result = func(a,b)
+        return result
+    return wrapper
+@my_decorators
+def add(a,b):
+    return a + b
+print(add(10,20))
+
+# decorators to count the number of occurences of each character in a string
+def my_decorators(func):
+    def wrapper(text):
+        result = func(text)
+        return result
+    return wrapper
+@my_decorators
+def count_occurance(text):
+    count = {}
+    for i in text:
+        if i in count:
+            count[i] += 1
+        else:
+            count[i] = 1
+    return count
+print(count_occurance("python"))            
