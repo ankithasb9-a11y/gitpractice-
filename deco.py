@@ -42,41 +42,56 @@ from functools import wraps
 #     def decorator(func):
 #         @wraps(func)
 #         def wrapper(*args,**kwargs):
-            
 #             for i in range(n):
-#                 result = func(*args,**kwargs)
-#             return result
+#                 func(*args,**kwargs)
+            
 #         return wrapper
 #     return decorator
-# @repaet(2)
+# @repaet(4)
 # def greet():
 #     print("hello")
 # greet()
 
 #retry
-def retry(func):
-    def wrapper():
-        for i in range(3):
-            result = func()
-            if result:
-                print("Login Successful")
-                break
-            else:
-                print("Wrong password! Try again")
+
+# def retry(func):
+#     def wrapper():
+        
+#         for i in range(3):
+#             result = func()
+#             if result:
+#                 print("login successful")
+#                 break
+#             else:
+#                 print("wrong password try again")
+#         else:
+#             print("account locked")
+#     return wrapper
+# @retry
+# def login():
+#     password=input("enter the password")
+#     if password == "1234":
+#         print("welcome to dashboard")
+#         return True
+#     return False
+# login()
+
+
+#cache
+# 
+
+#login/based role
+def check_role(func):
+    def wrapper(role):
+        
+        if role == "admin":
+            print("access granted")
+            return func(role)
         else:
-            print("Account Locked")
+            print("access denied")
     return wrapper
+@check_role
+def login(role):
+    print("welcome to dashboard")
 
-
-@retry
-def login():
-    password = input("Enter password: ")
-
-    if password == "1234":
-        return True
-    else:
-        return False
-
-
-login()
-    
+login("user")
