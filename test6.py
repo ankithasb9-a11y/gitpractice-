@@ -127,9 +127,9 @@
 # else:
 #     print("not prime")
 
-number = 5832
-sum = 0
-for i in str(number):
-    sum += int(i)
-print(sum)
+# number = 5832
+# sum = 0
+# for i in str(number):
+#     sum += int(i)
+# print(sum)
 

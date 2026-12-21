@@ -81,17 +81,17 @@ from functools import wraps
 # 
 
 #login/based role
-def check_role(func):
-    def wrapper(role):
+# def check_role(func):
+#     def wrapper(role):
         
-        if role == "admin":
-            print("access granted")
-            return func(role)
-        else:
-            print("access denied")
-    return wrapper
-@check_role
-def login(role):
-    print("welcome to dashboard")
+#         if role == "admin":
+#             print("access granted")
+#             return func(role)
+#         else:
+#             print("access denied")
+#     return wrapper
+# @check_role
+# def login(role):
+#     print("welcome to dashboard")
 
-login("user")
+# login("user")
