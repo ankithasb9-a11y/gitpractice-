@@ -172,7 +172,7 @@
 # print(students["student2"]["age"])
     
 
-s = frozenset({1,2,3},[4,5,6])
+s = frozenset({1,2,3})
 print(s)
 
 

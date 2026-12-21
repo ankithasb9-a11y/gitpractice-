@@ -684,10 +684,10 @@
 # f.close()
 # print(f.closed)
 
-with open("data.txt", "w+") as f:
-    f.write("Hello Python")
+# with open("data.txt", "w+") as f:
+#     f.write("Hello Python")
 
-    f.seek(0)
+#     f.seek(0)
 
-    data = f.read()
-    print(data)
+#     data = f.read()
+#     print(data)

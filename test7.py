@@ -133,16 +133,16 @@
 #     return f
 # print(count_vowel(word))
 
-word = "programming"
-def non_repeat(word):
-    f={}
-    for i in word:
-        if i in f:
-            f[i] += 1
-        else:
-            f[i] = 1
-    for i in word:
-        if f[i]==1:
-            return i
-    return None
-print(non_repeat(word))
+# word = "programming"
+# def non_repeat(word):
+#     f={}
+#     for i in word:
+#         if i in f:
+#             f[i] += 1
+#         else:
+#             f[i] = 1
+#     for i in word:
+#         if f[i]==1:
+#             return i
+#     return None
+# print(non_repeat(word))

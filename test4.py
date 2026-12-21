@@ -50,9 +50,9 @@ user("nikitha125")
 user("nikitha125")
 user("nikitha125")
 
+# create a python module named calculator.py containing 
 
-
-
+# create a decorator named execution time that calculate and print and apply function that print 1 to 1lakh
 
 
 
