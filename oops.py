@@ -185,3 +185,22 @@
 # obj.add(10, 20)
 # obj.add(10, 20, 30)
 # obj.add(10)
+
+
+# MRO
+class A:
+    def display(self):
+        print("class A")
+class B(A):
+    def display(self):
+        print("class B")
+        super().display()
+class C(A):
+    def display(self):
+        print("class C")
+        super().display()
+class D(B,C):
+    pass
+obj = D()
+obj.display()
+print(D.mro())                            
