@@ -1,13 +1,17 @@
-class  rectangle:
-    def __init__(self,length,breadth):
-        self.length = length
-        self.breadth = breadth
-    def area(self):
-        return self.length * self.breadth
-    def perimeter(self):
-        return 2 * (self.length + self.breadth)
-r1 = rectangle(10,5) 
-print("length:",r1.length)
-print("breadth:",r1.breadth)
-print("area:",r1.area())
-print("perimeter",r1.perimeter())  
+class parent:
+    def parent_method(self):
+        print("this is the parent class")
+class child(parent):
+    def child_method(self):
+        print("this is the child class")
+class grandchild(child):
+    def grandchild_method(self):
+        print("this is the grandchild class")
+obj = grandchild()
+print(issubclass(child,parent))
+print(issubclass(grandchild,child))
+print(issubclass(grandchild,parent))
+print(isinstance(obj,grandchild))
+print(isinstance(obj,child))
+print(isinstance(obj,parent))        
+                    
