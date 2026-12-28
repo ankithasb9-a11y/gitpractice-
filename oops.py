@@ -203,4 +203,6 @@ class D(B,C):
     pass
 obj = D()
 obj.display()
-print(D.mro())                            
+print(D.mro()) 
+
+
